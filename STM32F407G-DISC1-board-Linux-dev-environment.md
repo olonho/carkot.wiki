@@ -9,4 +9,5 @@ Then you'll need "cross" gdb for debugging of your ARM binaries:
 
 `sudo apt-get install gdb-arm-none-eabi`
 
-Then get st-link tools from [https://github.com/texane/stlink](https://github.com/texane/stlink) and build them. You'll also find howtos in pdfs and README files of this repo.
+Then get st-link tools from [https://github.com/texane/stlink](https://github.com/texane/stlink) and build them. You'll also find howtos in pdf and README files of this repo.
+You can also compile and use st-link tools on Raspberry Pi.
