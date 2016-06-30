@@ -1,0 +1,12 @@
+By default development for STM32 is done in Windows OS using one of special IDEs described in user manuals.
+This is not convenient for MacOS X and Linux users.
+
+First you'll need to get gcc cross-compiler for arm arch. On Ubuntu/Debian you can install it using:
+
+`sudo apt-get install gcc-arm-none-eabi`
+
+Then you'll need "cross" gdb for debugging of your ARM binaries:
+
+`sudo apt-get install gdb-arm-none-eabi`
+
+Then get st-link tools from [https://github.com/texane/stlink](https://github.com/texane/stlink) and build them. You'll also find howtos in pdfs and README files of this repo.
