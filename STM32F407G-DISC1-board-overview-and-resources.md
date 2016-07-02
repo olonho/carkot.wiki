@@ -6,4 +6,4 @@ STM32F407G-DISC1 is a high performance STM32M4 MCU based board. It has 196 Kb of
 * [MCU page](http://www.st.com/content/st_com/en/products/microcontrollers/stm32-32-bit-arm-cortex-mcus/stm32f4-series/stm32f407-417/stm32f407vg.html)
 
 Tutorials:
-* [Using DMA](http://www.embedds.com/using-direct-memory-access-dma-in-stm23-projects/)
+* [Many useful tutorials on different aspects of STM32 MCU programming](http://www.embedds.com/category/arm-cortex-tutorial/)
