@@ -11,8 +11,8 @@ We can control all the logical things using MCU GPIO pins but this pins can't su
 We use [ST L293D](http://www.st.com/content/ccc/resource/technical/document/datasheet/04/ac/22/f9/20/5d/43/a1/CD00000059.pdf/files/CD00000059.pdf/jcr:content/translations/en.CD00000059.pdf) engine driver.
 
 Here is a MCU+L293D+engine commutation scheme. I use this scheme for our cars.
-![](blob:https%3A//drive.google.com/0f48cd7d-9019-438f-ba53-1d74fd4ac18d)
-![](blob:https%3A//drive.google.com/af10f3bd-6294-42f4-84a0-14bda9262683)
+![](https://drive.google.com/0f48cd7d-9019-438f-ba53-1d74fd4ac18d)
+![](https://drive.google.com/af10f3bd-6294-42f4-84a0-14bda9262683)
 
 Second engine is added quite easily. You just need to attach controlling GPIO pins to ENABLE2, INPUT3, INPUT4 pins of L293D (right IC on the pic below). L293D pins and MCU GPIO pins are directly connected together so you can easily understand how L293D pins behave if you remember about spec on GPIO pins behavior up here.
 ![](http://api.ning.com/files/2JurkTHbQdyEJc0Us*C9I5BgklPg596Okj8IKIsIa8WQR3T3KTnIIyLYDn9llE4Hao3cvc2vNy2S8ytKUmseZB*S5uMsuuwT/l293dpin.jpeg?width=500)
