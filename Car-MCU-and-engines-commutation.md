@@ -7,7 +7,7 @@ Its pins has the following responsibilities:
 If PB5 and PB6 have the same logical level at the same time then engine doesn't rotate.
 
 We can control all the logical things using MCU GPIO pins but this pins can't supply enough power for our engines. I guess MCU would just burn if we connect GPIO pins to the engines. So we need some power source that can be controlled by GPIO pins. This kind of source is called engine driver.
-We use [engine driver IC Datasheet](http://www.st.com/content/ccc/resource/technical/document/datasheet/04/ac/22/f9/20/5d/43/a1/CD00000059.pdf/files/CD00000059.pdf/jcr:content/translations/en.CD00000059.pdf) IC.
+We use [ST L293D](http://www.st.com/content/ccc/resource/technical/document/datasheet/04/ac/22/f9/20/5d/43/a1/CD00000059.pdf/files/CD00000059.pdf/jcr:content/translations/en.CD00000059.pdf) engine driver.
 
 
 
