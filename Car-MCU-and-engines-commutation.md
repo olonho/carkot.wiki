@@ -11,7 +11,7 @@ We use [ST L293D](http://www.st.com/content/ccc/resource/technical/document/data
 
 
 
-Tutorials our engine driver commutation that I found helpful:
+Tutorials about our engine driver commutation that I found helpful:
 * [https://learn.adafruit.com/assets/2488](https://learn.adafruit.com/assets/2488)
 * [http://www.robotplatform.com/howto/L293/motor_driver_1.html](http://www.robotplatform.com/howto/L293/motor_driver_1.html)
 * [http://www.instructables.com/id/Control-your-motors-with-L293D-and-Arduino/step2/Advanced-implementation/](http://www.instructables.com/id/Control-your-motors-with-L293D-and-Arduino/step2/Advanced-implementation/)
