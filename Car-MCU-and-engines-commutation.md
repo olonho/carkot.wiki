@@ -17,7 +17,7 @@ Here is a MCU+L293D+engine commutation scheme. I use this scheme for our cars.
 Second engine is added quite easily. You just need to attach controlling GPIO pins to ENABLE2, INPUT3, INPUT4 pins of L293D (right IC on the pic below). L293D pins and MCU GPIO pins are directly connected together so you can easily understand how L293D pins behave if you remember about spec on GPIO pins behavior up here.
 ![](http://api.ning.com/files/2JurkTHbQdyEJc0Us*C9I5BgklPg596Okj8IKIsIa8WQR3T3KTnIIyLYDn9llE4Hao3cvc2vNy2S8ytKUmseZB*S5uMsuuwT/l293dpin.jpeg?width=500)
 
-Also you can add one more battery in serial to the current one. This allows to supply more voltage to the engines and speed them up. As I remember L293D divides battery voltage between its 2 outputs.
+Also you can add one more battery in serial to the current one. This allows to supply more voltage to the engines and speed them up. Also L293D doesn't apply all the Vss voltage to its outputs. For example if I apply 7.5 Vss then I get 5.6 V on each of 2 engines connected to outputs.
 
 Tutorials about our engine driver commutation that I found helpful. Find additional information here.
 * [https://learn.adafruit.com/assets/2488](https://learn.adafruit.com/assets/2488)
