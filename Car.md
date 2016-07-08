@@ -2,4 +2,4 @@ Car platform: DFRobot Pirate 4wd. It includes body, wheels, engines, reduction d
 
 Motor drivers: ST L293D
 
-[Tutorial on how to creat RC car](http://www.uugear.com/portfolio/use-raspberry-pi-to-create-obstacle-avoiding-robot-chassis/)
+Controlling MCU board: STM32F407G-DISC1
