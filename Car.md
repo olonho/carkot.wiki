@@ -16,7 +16,7 @@ Assembled car frontal view.
 Assembled car top view.
 ![](https://pp.vk.me/c626423/v626423598/15aea/r1AUd-STfPA.jpg)
 
-1 - MCU and engine driver IC power supply. It is usual USB charger for Phones/Tablets/etc. In order to power up the car you need to connect power supply connector to MCU board 5V and GND pins. I haven't checked but it is probably ok to connect the charger to PC USB port (2) too.
+1 - MCU and engine driver IC power supply. It is usual USB charger for Phones/Tablets/etc. In order to power up the car you need to connect 2 usb charger wires to MCU board 5V and GND pins. I haven't checked but it is probably ok to connect the charger to PC USB port (2) too.
 
 2 - USB port for connecting to PC. Use it to power up MCU, debug, flash it.
 
