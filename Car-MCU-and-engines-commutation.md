@@ -18,7 +18,7 @@ Second engine is added quite easily. You just need to attach controlling GPIO pi
 
 ![](http://api.ning.com/files/2JurkTHbQdyEJc0Us*C9I5BgklPg596Okj8IKIsIa8WQR3T3KTnIIyLYDn9llE4Hao3cvc2vNy2S8ytKUmseZB*S5uMsuuwT/l293dpin.jpeg?width=500)
 
-Here is how to connect the 2nd engine:
+Here is how to connect the 2nd engine controlled the same way as the 1st:
 * Connect PB4 to L293D pin 9
 * Connect L293D pin 7 to L293D pin 15
 * Connect L293D pin 2 to L293D pin 10
