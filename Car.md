@@ -39,7 +39,14 @@ Car top-side view with removed MCU board platform.
 4 - Car engine control connector. See its purpose in the previous section. This should be connected to right inputs of engine driver IC. Engine driver IC has two channels each one controls one pair of wheels (left or right). You can find info about engine and engine driver commutation on dedicated wiki page.
 
 5 - Engine driver. This accepts low current logical signals from MCU GPIOs and converts them into high power signals for car engines.
+***
+Car top view with removed MCU board platform and removed engine driver breadboard platform.
+![](https://pp.vk.me/c626423/v626423598/15ae1/BS0hSEmHkgY.jpg)
+This part of car contains 4 engines with reduction drives and 5 AA batteries used as power source for the engines. Voltage sum is 1.2-1.5 * 5. Up to ~2A current is used by the engines.
 
-Uses 5 AA batteries as power source. Voltage sum is 1.2-1.5 * 5, up to ~2A current is used by the engines.
+1 - Engines power supply wires. + wire should go into engine driver IC Vss pin. - wire should go to engine driver IC breadboard -.
 
-2 - 
+2 - Left wheels engines pair power supply wires. They should be connected to engine driver IC output pins related to left wheels pair.
+
+2 - Right wheels engines pair power supply wires. They should be connected to engine driver IC output pins related to right wheels pair.
+
